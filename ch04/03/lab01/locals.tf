@@ -6,7 +6,7 @@ locals {
 
   s3bucket = {
     name   = "tfstate"
-    bucket = "${local.org}-tfstate-jindoring"
+    bucket = "${local.org}-tfstate-kdt20"
 
     versioning_configuration = {
       status = "Enabled"

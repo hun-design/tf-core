@@ -9,7 +9,7 @@ terraform {
   }
 
   backend "s3" {
-    bucket = "tf-core-tfstate-jindoring"
+    bucket = "tf-core-tfstate-kdt20"
     key    = "petclinic/terraform.tfstate"
     region = "ap-northeast-2"
     # 암호화

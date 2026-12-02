@@ -8,7 +8,7 @@ terraform {
     }
   }
   backend "s3" {
-    bucket = "tf-core-tfstate-jindoring"
+    bucket = "tf-core-tfstate-kdt20"
     key    = "gallery/lab02/terraform.tfstate"
     region = "ap-northeast-2"
     # 암호화
