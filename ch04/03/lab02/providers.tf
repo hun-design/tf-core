@@ -9,8 +9,8 @@ terraform {
   }
 
   backend "s3" {
-    bucket = "tf-core-tfstate-jindoring"
-    key    = "04.03/lab02/terraform.tfstate"
+    bucket = "tf-core-tfstate-kdt20"
+    key    = "ch04/03/lab02/terraform.tfstate"
     region = "ap-northeast-2"
     # 암호화
     encrypt      = true
